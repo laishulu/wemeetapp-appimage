@@ -194,7 +194,7 @@
           if ! grep -q '^StartupWMClass=' AppDir/usr/share/applications/wemeetapp.desktop; then
             [ -z "$(tail -c 1 AppDir/usr/share/applications/wemeetapp.desktop)" ] || \
               printf '\n' >> AppDir/usr/share/applications/wemeetapp.desktop
-            printf 'StartupWMClass=wemeet\n' >> AppDir/usr/share/applications/wemeetapp.desktop
+            printf 'StartupWMClass=wemeetapp\n' >> AppDir/usr/share/applications/wemeetapp.desktop
           fi
 
           cp -p AppDir/usr/share/applications/wemeetapp.desktop AppDir/wemeetapp.desktop
